@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/primary.swiftdeps"
+  },
+  "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRFallbackDelivery.swift": {
+    "dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.d",
+    "object": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.swift.o",
+    "swiftmodule": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery~partial.swiftmodule",
+    "swift-dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.swiftdeps",
+    "diagnostics": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.dia"
+  },
+  "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRManifest.swift": {
+    "dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.d",
+    "object": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.swift.o",
+    "swiftmodule": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest~partial.swiftmodule",
+    "swift-dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.swiftdeps",
+    "diagnostics": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.dia"
+  },
+  "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRPrimaryDeliveryManager.swift": {
+    "dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.d",
+    "object": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.swift.o",
+    "swiftmodule": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.swiftdeps",
+    "diagnostics": "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.dia"
+  }
+}

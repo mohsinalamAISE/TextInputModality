@@ -1,0 +1,253 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.ODRManager-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/sources",
+      "importPath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRFallbackDelivery.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRManifest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRPrimaryDeliveryManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ODRManager",
+      "moduleOutputPath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/Modules/ODRManager.swiftmodule",
+      "objects" : [
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.swift.o",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.swift.o",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/include/ODRManager-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "odrmanager"
+      ],
+      "outputFileMapPath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRFallbackDelivery.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRManifest.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/ODRPrimaryDeliveryManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/Modules/ODRManager.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRFallbackDelivery.swift",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRManifest.swift",
+        "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRPrimaryDeliveryManager.swift"
+      ],
+      "tempsPath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "ODRManager" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ODRManager",
+      "-package-name",
+      "odrmanager",
+      "-c",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRFallbackDelivery.swift",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRManifest.swift",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRPrimaryDeliveryManager.swift",
+      "-I",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/include/ODRManager-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "odrmanager",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "ODRManager" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRFallbackDelivery.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRManifest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/apple/Input and Output Modality/Packages/ODRManager/Sources/ODRManager/ODRPrimaryDeliveryManager.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/sources"
+    },
+    "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "charsPerToken" : 3.5,
+  "schemaVersion" : 1,
+  "note" : "Lower charsPerToken = higher estimated token count (more conservative budget). Range 2.0–8.0 enforced at runtime."
+}

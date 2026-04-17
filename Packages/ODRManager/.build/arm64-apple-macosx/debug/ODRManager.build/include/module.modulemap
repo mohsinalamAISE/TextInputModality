@@ -1,0 +1,3 @@
+module ODRManager {
+    header "/Users/apple/Input and Output Modality/Packages/ODRManager/.build/arm64-apple-macosx/debug/ODRManager.build/include/ODRManager-Swift.h"
+}

@@ -1,0 +1,8 @@
+# Python 3.12 recommended. Gemma 4 HF export requires litert-torch from GitHub (PyPI 0.8.x
+# export_hf is too minimal for Gemma4ForConditionalGeneration).
+git+https://github.com/google-ai-edge/litert-torch.git
+mediapipe>=0.10.14
+transformers>=4.51.0
+huggingface_hub
+# Required for Gemma 4 `image_text_to_text` export: `AutoImageProcessor.from_pretrained`.
+torchvision

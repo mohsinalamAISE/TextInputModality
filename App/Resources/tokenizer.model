@@ -1,0 +1,6 @@
+# TextInputModality — tokenizer resource slot (v1)
+# This file satisfies the app bundle check used for ODR / “tokenizer” delivery wiring.
+# Ship your production tokenizer binary here when your pipeline produces one; until then,
+# token budgeting uses TextInputCore heuristics + tokenization_config.json (charsPerToken).
+schemaVersion=1
+format=text-marker

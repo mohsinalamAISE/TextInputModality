@@ -1,0 +1,17 @@
+# Local Gemma 4 weights (large — do not commit)
+gemma-4-transformers-gemma-4-e2b-it-v1/
+
+# On-device LLM bundles (use Git LFS or CI artifacts; see Build/MODEL_BUNDLES.txt)
+gemma2-2b-it-gpu-int8.bin
+*.task
+
+# Python conversion venv / export artifacts
+.convert-venv/
+gemma4_litert_export/
+
+# Xcode / SwiftPM / CocoaPods
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+Pods/

@@ -1,0 +1,41 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "odrmanager",
+          "kind" : "fileSystem",
+          "location" : "/Users/apple/Input and Output Modality/Packages/ODRManager",
+          "name" : "ODRManager"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/apple/Input and Output Modality/Packages/ODRManager"
+        },
+        "subpath" : "odrmanager"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "textinputui",
+          "kind" : "fileSystem",
+          "location" : "/Users/apple/Input and Output Modality/Packages/TextInputUI",
+          "name" : "TextInputUI"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/apple/Input and Output Modality/Packages/TextInputUI"
+        },
+        "subpath" : "textinputui"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

@@ -1,0 +1,25 @@
+Third-party model notice (bundled weights)
+==========================================
+
+This application may include on-device inference weights for Google’s Gemma
+family of open models (for example Gemma 2 2B IT in MediaPipe-compatible form).
+
+Your obligations depend on which checkpoint you ship and how you obtained it.
+Before distributing on the App Store or elsewhere, review and comply with:
+
+  • Google Gemma Terms of Use — https://ai.google.dev/gemma/terms
+
+If your variant is released under Apache License 2.0 (as stated on the model
+card for that checkpoint), also comply with Apache-2.0 notice and license-copy
+requirements for that distribution.
+
+Runtime (inference engine)
+--------------------------
+On-device inference may use Google MediaPipe Tasks GenAI. See CocoaPods
+acknowledgements / dependency licenses bundled with your build for MediaPipe
+and other libraries.
+
+Trademarks
+----------
+“Gemma” and related names are trademarks of Google LLC. This notice does not
+grant any trademark rights.
